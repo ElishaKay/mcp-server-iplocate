@@ -14,6 +14,10 @@ This MCP server provides tools to look up detailed information about IP addresse
 - **Company Data**: Organization name, domain, business type
 - **Abuse Contacts**: Email, phone, and address for reporting malicious activity
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/iplocate-mcp-server-iplocate).
+
 ## Requirements
 
 To follow our quick start setup instructions, you will need:
